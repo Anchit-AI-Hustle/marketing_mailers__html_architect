@@ -1,0 +1,18 @@
+{
+  "name": "marketing-mailers-html-architect",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-04",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "ai": { "binding": "AI" },
+  "vars": {
+    "OPENAI_API_KEY": "workers-ai",
+    "OPENAI_TEXT_MODEL": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+    "APP_AI_PROVIDER": "openai"
+  },
+  "observability": { "enabled": true }
+}
