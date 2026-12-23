@@ -45,7 +45,8 @@ marketing_mailers__html_architect/
 supabase/.temp/
 
 # Claude Code local config
-.claude/
+.claude/*
+!.claude/skills/
 
 # Credentials and PATs
 *.pat
